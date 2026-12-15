@@ -4,8 +4,10 @@
   "DeveloperName": "MaxiBarbacoa",
   "DeveloperEmail": "maxibarbacoa@gmail.com",
   "PaypalHandleOrUrl": "https://www.paypal.com/paypalme/MaxiBarbacoa",
-  "NoteEs": "Los aportes son 100% voluntarios y se abren en tu navegador a traves de PayPal.",
-  "NoteEn": "Contributions are 100% voluntary and open in your browser through PayPal.",
+  "MercadoPagoAlias": "",
+  "MercadoPagoCvu": "",
+  "NoteEs": "Los aportes son 100% voluntarios y se abren en tu navegador a traves de la plataforma seleccionada.",
+  "NoteEn": "Contributions are 100% voluntary and open in your browser through the selected platform.",
   "Tiers": [
     {
       "AmountLabel": "USD 5",
@@ -30,6 +32,50 @@
       "DescriptionEs": "Si te gusto mucho esta aplicacion, recibir un pago por ella me motiva muchisimo.",
       "DescriptionEn": "If you really liked this app, getting paid for it motivates me hugely.",
       "Url": "https://www.paypal.com/paypalme/MaxiBarbacoa/50USD"
+    }
+  ],
+  "InternationalTiers": [
+    {
+      "AmountLabel": "USD 5",
+      "TitleEs": "Aporte minimo (USD 5)",
+      "TitleEn": "Minimum boost (USD 5)",
+      "DescriptionEs": "Si la aplicacion no te gusto o apenas la probaste, tu aporte minimo me ayudara a seguir mejorando.",
+      "DescriptionEn": "If the app didn't click or you just tried it, a small boost helps me keep improving it.",
+      "Url": "https://www.paypal.com/paypalme/MaxiBarbacoa/5USD"
+    },
+    {
+      "AmountLabel": "USD 20",
+      "TitleEs": "Reconocimiento (USD 20)",
+      "TitleEn": "Appreciation (USD 20)",
+      "DescriptionEs": "Si te gusto un poco esta aplicacion, hacemelo saber con un reconocimiento.",
+      "DescriptionEn": "If you liked this app a bit, let me know with a token of appreciation.",
+      "Url": "https://www.paypal.com/paypalme/MaxiBarbacoa/20USD"
+    },
+    {
+      "AmountLabel": "USD 50",
+      "TitleEs": "Impulso fuerte (USD 50)",
+      "TitleEn": "Strong support (USD 50)",
+      "DescriptionEs": "Si te gusto mucho esta aplicacion, recibir un pago por ella me motiva muchisimo.",
+      "DescriptionEn": "If you really liked this app, getting paid for it motivates me hugely.",
+      "Url": "https://www.paypal.com/paypalme/MaxiBarbacoa/50USD"
+    }
+  ],
+  "ArgentinaTiers": [
+    {
+      "AmountLabel": "Abrir MP",
+      "TitleEs": "Mercado Pago",
+      "TitleEn": "Mercado Pago",
+      "DescriptionEs": "Aporte local desde Argentina a traves de Mercado Pago.",
+      "DescriptionEn": "Local contribution from Argentina via Mercado Pago.",
+      "Url": ""
+    },
+    {
+      "AmountLabel": "Cafecito",
+      "TitleEs": "Cafecito",
+      "TitleEn": "Cafecito",
+      "DescriptionEs": "Invitame un cafecito desde Argentina.",
+      "DescriptionEn": "Buy me a cafecito from Argentina.",
+      "Url": ""
     }
   ]
 }
